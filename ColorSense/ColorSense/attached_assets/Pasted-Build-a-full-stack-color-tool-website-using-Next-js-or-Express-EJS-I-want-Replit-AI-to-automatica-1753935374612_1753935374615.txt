@@ -1,0 +1,110 @@
+Build a full-stack color tool website using Next.js or Express + EJS. I want Replit AI to automatically generate all pages, routes, and core functionality. I will not be adding code manually.
+
+📁 Sitemap Structure with Feature Descriptions + Subfeatures + Related Tools:
+
+Homepage (`/`)
+- Description: Central hub introducing all tools and features. Includes navigation, hero section, and SEO meta tags.
+- Related Tools: Trending palettes, color converter, blog highlights
+
+Explore Palettes (`/explore-palettes`)
+- Description: Browse curated color palettes by theme, trend, or mood. Each palette includes HEX codes and preview swatches.
+- Subpages:
+  - `/explore-palettes/trending`: Most liked or frequently used palettes
+  - `/explore-palettes/vintage`: Retro-inspired palettes with muted tones
+  - `/explore-palettes/minimal`: Clean palettes with 2–4 colors
+  - `/explore-palettes/seasonal`: Palettes inspired by seasons (spring, fall, etc.)
+- Related Tools: Harmonies generator, create palette, blog on color trends
+
+Create Palette (`/create-palette`)
+- Description: Interactive tool to build custom palettes from scratch or modify existing ones.
+- Subfeatures:
+  - `/create-palette/lock-unlock-colors`: Lock specific colors to preserve them during regeneration
+  - `/create-palette/random-generator`: Generate a palette of 5 random colors
+  - `/create-palette/color-adjustments`: Adjust hue, saturation, brightness of each color
+  - `/create-palette/export-options`: Export palette as PNG, CSS, SVG, or JSON
+  - `/create-palette/contrast-checker`: Check contrast ratio between two colors for accessibility
+  - `/create-palette/palette-naming`: Suggest creative names using AI or user input
+- Related Tools: Color converter, harmonies, contrast checker, pick from image
+
+Pick from Image (`/pick-from-image`)
+- Description: Upload an image and extract dominant or selected colors.
+- Subfeatures:
+  - `/pick-from-image/pixel-picker`: Click any pixel to get its HEX, RGB, HSL values
+  - `/pick-from-image/auto-palette`: Automatically generate a palette from image content
+  - `/pick-from-image/color-history`: Save and view previously picked colors
+  - `/pick-from-image/ai-color-suggestions`: AI suggests palettes based on image mood and content
+- Related Tools: Create palette, color details, blog on image-based design
+
+Color Tools (`/color-tools`)
+- Description: Utility hub for color conversion, analysis, and accessibility.
+- Subfeatures:
+  - `/color-tools/converter`: Convert between HEX, RGB, HSL, CMYK, LAB, HWB
+  - `/color-tools/harmonies`: Generate color harmonies like complementary, triadic, analogous
+  - `/color-tools/contrast-checker`: WCAG compliance checker for foreground/background contrast
+  - `/color-tools/color-details/:hexcode`: Show full breakdown of a color including name, values, and related colors
+  - `/color-tools/color-combinations`: Display recommended color pairings for any base color
+  - `/color-tools/color-variations`: Show tints and shades of a color in 10% increments
+  - `/color-tools/accessibility-simulator`: Preview how palettes appear to users with color blindness (protanopia, deuteranopia, etc.)
+- Related Tools: Create palette, explore palettes, learn colors
+
+Mood-Based Palette Generator (`/mood-generator`)
+- Description: Generate palettes based on selected moods like “calm,” “energetic,” “romantic,” etc.
+- Related Tools: Create palette, harmonies, blog on emotional design
+
+Color of the Day (`/color-of-the-day`)
+- Description: Daily featured color with HEX/RGB values, meaning, and usage tips.
+- Related Tools: Converter, color details, blog
+
+Color Stories / Case Studies (`/color-stories`)
+- Description: Showcase how designers used specific palettes in real-world projects.
+- Related Tools: Explore palettes, blog, collaborative palettes
+
+Collaborative Palettes (`/collaborative-palettes`)
+- Description: Users can create, share, and comment on palettes. Includes basic user profiles and activity feed.
+- Related Tools: Trending palettes, export options, blog
+
+User Authentication (`/auth`)
+- Description: Login/signup system to allow saving palettes, commenting, and syncing across devices.
+-  Related Tools: Collaborative palettes, create palette, color history
+
+API Access (`/api-access`)
+- Description: RESTful API documentation for developers. Includes endpoints for color picking, palette generation, and color data.
+- Related Tools: Converter, color details, developer blog posts
+
+Design Tool Integrations (`/design-tool-integrations`)
+- Description: Guides and plugin links for Figma, Adobe CC, and other platforms. Placeholder content for future integrations.
+- Related Tools: Export options, API access, blog tutorials
+
+Learn Colors (`/learn-colors`)
+- Description: Educational hub for color theory and design basics.
+- Subpages:
+  - `/learn-colors/what-is-hex`: Explain HEX color codes and their usage
+  - `/learn-colors/how-to-choose-color-scheme`: Guide on selecting color schemes for design
+  - `/learn-colors/color-theory-basics`: Overview of color theory principles
+  - `/learn-colors/glossary`: Definitions of key color terms
+- Related Tools: Converter, harmonies, create palette
+
+Blog (`/blog`)
+- Description: Articles on color design, trends, accessibility, and creative workflows.
+- Related Tools: Explore palettes, learn colors, collaborative palettes
+
+About / Contact (`/about`)
+- Description: Info about the platform, mission, and contact form.
+- Related Tools: Blog, API access, homepage
+
+ Performance Optimization (Global)
+- Description: Implement lazy loading, asset compression, and CDN usage for faster performance across all pages.
+
+Requirements:
+- Each page must have its own route and meta description
+- Use structured data (JSON-LD) for SEO using schema.org types
+- Include global navigation and footer
+- Make the site responsive and accessible
+- Add internal links to related tools on every page for SEO and user flow
+
+After building, please:
+- Tell me which features were successfully implemented with working functionality
+- Tell me which features were added as placeholders or need step-by-step guidance
+- Suggest how I can guide you to complete the remaining features
+
+I want this to be as complete as possible with minimal manual input.
